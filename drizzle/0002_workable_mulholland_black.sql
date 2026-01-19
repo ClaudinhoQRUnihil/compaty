@@ -1,0 +1,2 @@
+ALTER TABLE `questionnaires` MODIFY COLUMN `category` enum('pessoal','amorosa','amizade','profissional','grupos') NOT NULL;--> statement-breakpoint
+ALTER TABLE `questionnaires` ADD `subcategory` varchar(100);

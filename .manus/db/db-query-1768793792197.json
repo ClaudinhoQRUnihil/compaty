@@ -1,0 +1,21 @@
+{
+  "query": "SELECT * FROM questionnaires WHERE level = 1 AND subLevel = 1; DELETE FROM questionnaires WHERE level = 1 AND subLevel = 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3Py1c19Y6EGQWPa.root --database D93z2nWX3ASap7jPBJd6yR --execute SELECT * FROM questionnaires WHERE level = 1 AND subLevel = 1; DELETE FROM questionnaires WHERE level = 1 AND subLevel = 1;",
+  "rows": [
+    {
+      "id": "30003",
+      "level": "1",
+      "subLevel": "1",
+      "category": "pessoal",
+      "title": "Questionário Básico - Dados Pessoais",
+      "description": "Perguntas fundamentais sobre dados pessoais e características físicas para compatibilidade",
+      "questionCount": "20",
+      "createdAt": "2026-01-19 03:36:12",
+      "subcategory": "Básico"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tlevel\tsubLevel\tcategory\ttitle\tdescription\tquestionCount\tcreatedAt\tsubcategory\n30003\t1\t1\tpessoal\tQuestionário Básico - Dados Pessoais\tPerguntas fundamentais sobre dados pessoais e características físicas para compatibilidade\t20\t2026-01-19 03:36:12\tBásico\n",
+  "stderr": "",
+  "execution_time_ms": 432
+}

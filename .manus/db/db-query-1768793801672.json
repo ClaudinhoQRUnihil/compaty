@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM questions WHERE questionnaireId IN (SELECT id FROM questionnaires WHERE level = 1 AND subLevel = 1); DELETE FROM questionnaires WHERE level = 1 AND subLevel = 1;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3Py1c19Y6EGQWPa.root --database D93z2nWX3ASap7jPBJd6yR --execute DELETE FROM questions WHERE questionnaireId IN (SELECT id FROM questionnaires WHERE level = 1 AND subLevel = 1); DELETE FROM questionnaires WHERE level = 1 AND subLevel = 1;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 431
+}

@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1768783476043,
+      "tag": "0000_remarkable_phantom_reporter",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1768783626692,
+      "tag": "0001_concerned_vance_astro",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1768793698397,
+      "tag": "0002_workable_mulholland_black",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1768796154155,
+      "tag": "0003_giant_cloak",
+      "breakpoints": true
+    }
+  ]
+}

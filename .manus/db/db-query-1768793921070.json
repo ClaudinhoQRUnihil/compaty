@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM answers; DELETE FROM questions; DELETE FROM userResponses; DELETE FROM questionnaires;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 3Py1c19Y6EGQWPa.root --database D93z2nWX3ASap7jPBJd6yR --execute DELETE FROM answers; DELETE FROM questions; DELETE FROM userResponses; DELETE FROM questionnaires;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 537
+}

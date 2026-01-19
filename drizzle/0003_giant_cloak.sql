@@ -1,0 +1,1 @@
+ALTER TABLE `questions` MODIFY COLUMN `questionType` enum('multiple_choice','scale','yes_no','text','date') DEFAULT 'multiple_choice';
